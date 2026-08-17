@@ -1,0 +1,170 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ChatGPT//Weddinger Wiesel Spielplan//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Weddinger Wiesel 1 – Mini U10 Fortgeschrittene 2
+X-WR-TIMEZONE:Europe/Berlin
+BEGIN:VEVENT
+UID:weddinger-wiesel-2026-27-1@chatgpt
+DTSTAMP:20260817T153000Z
+DTSTART;TZID=Europe/Berlin:20260912T120000
+DTEND;TZID=Europe/Berlin:20260912T133000
+SUMMARY:Einheit Pankow 1 vs. Weddinger Wiesel 1
+LOCATION:Hauptstraße (Halle 2)
+DESCRIPTION:Mini u10 Fortgeschrittene 2\nSpielr. 5
+END:VEVENT
+BEGIN:VEVENT
+UID:weddinger-wiesel-2026-27-2@chatgpt
+DTSTAMP:20260817T153000Z
+DTSTART;TZID=Europe/Berlin:20260919T110000
+DTEND;TZID=Europe/Berlin:20260919T123000
+SUMMARY:Weddinger Wiesel 1 vs. Ummeldung 2
+LOCATION:Putbusser Straße 10
+DESCRIPTION:Mini u10 Fortgeschrittene 2\nSpielr. 10
+END:VEVENT
+BEGIN:VEVENT
+UID:weddinger-wiesel-2026-27-3@chatgpt
+DTSTAMP:20260817T153000Z
+DTSTART;TZID=Europe/Berlin:20261004T093000
+DTEND;TZID=Europe/Berlin:20261004T110000
+SUMMARY:ALBA Thomas-Mann 1 vs. Weddinger Wiesel 1
+LOCATION:Hussitenstraße (links) 15
+DESCRIPTION:Mini u10 Fortgeschrittene 2\nSpielr. 15
+END:VEVENT
+BEGIN:VEVENT
+UID:weddinger-wiesel-2026-27-4@chatgpt
+DTSTAMP:20260817T153000Z
+DTSTART;TZID=Europe/Berlin:20261010T100000
+DTEND;TZID=Europe/Berlin:20261010T113000
+SUMMARY:Basket Dragons Marzahn 1 vs. Weddinger Wiesel 1
+LOCATION:Liebensteiner Straße 20
+DESCRIPTION:Mini u10 Fortgeschrittene 2\nSpielr. 20
+END:VEVENT
+BEGIN:VEVENT
+UID:weddinger-wiesel-2026-27-5@chatgpt
+DTSTAMP:20260817T153000Z
+DTSTART;TZID=Europe/Berlin:20261107T110000
+DTEND;TZID=Europe/Berlin:20261107T123000
+SUMMARY:Weddinger Wiesel 1 vs. SSV Lok Bernau 1
+LOCATION:Putbusser Straße 25
+DESCRIPTION:Mini u10 Fortgeschrittene 2\nSpielr. 25
+END:VEVENT
+BEGIN:VEVENT
+UID:weddinger-wiesel-2026-27-6@chatgpt
+DTSTAMP:20260817T153000Z
+DTSTART;TZID=Europe/Berlin:20261114T110000
+DTEND;TZID=Europe/Berlin:20261114T123000
+SUMMARY:Berlin Tiger 1 vs. Weddinger Wiesel 1
+LOCATION:Nostitzstraße (unten) 30
+DESCRIPTION:Mini u10 Fortgeschrittene 2\nSpielr. 30
+END:VEVENT
+BEGIN:VEVENT
+UID:weddinger-wiesel-2026-27-7@chatgpt
+DTSTAMP:20260817T153000Z
+DTSTART;TZID=Europe/Berlin:20261121T110000
+DTEND;TZID=Europe/Berlin:20261121T123000
+SUMMARY:Weddinger Wiesel 1 vs. Viktoria Mitte 1
+LOCATION:Putbusser Straße 35
+DESCRIPTION:Mini u10 Fortgeschrittene 2\nSpielr. 35
+END:VEVENT
+BEGIN:VEVENT
+UID:weddinger-wiesel-2026-27-8@chatgpt
+DTSTAMP:20260817T153000Z
+DTSTART;TZID=Europe/Berlin:20261129T100000
+DTEND;TZID=Europe/Berlin:20261129T113000
+SUMMARY:SV Empor Berlin 1 vs. Weddinger Wiesel 1
+LOCATION:Wichertstraße 40
+DESCRIPTION:Mini u10 Fortgeschrittene 2\nSpielr. 40
+END:VEVENT
+BEGIN:VEVENT
+UID:weddinger-wiesel-2026-27-9@chatgpt
+DTSTAMP:20260817T153000Z
+DTSTART;TZID=Europe/Berlin:20261205T110000
+DTEND;TZID=Europe/Berlin:20261205T123000
+SUMMARY:Weddinger Wiesel 1 vs. FBL Berlin 1
+LOCATION:Putbusser Straße 45
+DESCRIPTION:Mini u10 Fortgeschrittene 2\nSpielr. 45
+END:VEVENT
+BEGIN:VEVENT
+UID:weddinger-wiesel-2026-27-10@chatgpt
+DTSTAMP:20260817T153000Z
+DTSTART;TZID=Europe/Berlin:20270109T110000
+DTEND;TZID=Europe/Berlin:20270109T123000
+SUMMARY:Weddinger Wiesel 1 vs. Einheit Pankow 1
+LOCATION:Putbusser Straße 50
+DESCRIPTION:Mini u10 Fortgeschrittene 2\nSpielr. 50
+END:VEVENT
+BEGIN:VEVENT
+UID:weddinger-wiesel-2026-27-11@chatgpt
+DTSTAMP:20260817T153000Z
+DTSTART;TZID=Europe/Berlin:20270117T235900
+DTEND;TZID=Europe/Berlin:20270118T012900
+SUMMARY:Ummeldung 2 vs. Weddinger Wiesel 1
+LOCATION:N.N.
+DESCRIPTION:Mini u10 Fortgeschrittene 2\nSpielr. 55
+END:VEVENT
+BEGIN:VEVENT
+UID:weddinger-wiesel-2026-27-12@chatgpt
+DTSTAMP:20260817T153000Z
+DTSTART;TZID=Europe/Berlin:20270123T110000
+DTEND;TZID=Europe/Berlin:20270123T123000
+SUMMARY:Weddinger Wiesel 1 vs. ALBA Thomas-Mann 1
+LOCATION:Putbusser Straße 60
+DESCRIPTION:Mini u10 Fortgeschrittene 2\nSpielr. 60
+END:VEVENT
+BEGIN:VEVENT
+UID:weddinger-wiesel-2026-27-13@chatgpt
+DTSTAMP:20260817T153000Z
+DTSTART;TZID=Europe/Berlin:20270213T110000
+DTEND;TZID=Europe/Berlin:20270213T123000
+SUMMARY:Weddinger Wiesel 1 vs. Basket Dragons Marzahn 1
+LOCATION:Putbusser Straße 65
+DESCRIPTION:Mini u10 Fortgeschrittene 2\nSpielr. 65
+END:VEVENT
+BEGIN:VEVENT
+UID:weddinger-wiesel-2026-27-14@chatgpt
+DTSTAMP:20260817T153000Z
+DTSTART;TZID=Europe/Berlin:20270220T120000
+DTEND;TZID=Europe/Berlin:20270220T133000
+SUMMARY:SSV Lok Bernau 1 vs. Weddinger Wiesel 1
+LOCATION:Bernau - Zepernicker Chaussee 70
+DESCRIPTION:Mini u10 Fortgeschrittene 2\nSpielr. 70
+END:VEVENT
+BEGIN:VEVENT
+UID:weddinger-wiesel-2026-27-15@chatgpt
+DTSTAMP:20260817T153000Z
+DTSTART;TZID=Europe/Berlin:20270227T110000
+DTEND;TZID=Europe/Berlin:20270227T123000
+SUMMARY:Weddinger Wiesel 1 vs. Berlin Tiger 1
+LOCATION:Putbusser Straße 75
+DESCRIPTION:Mini u10 Fortgeschrittene 2\nSpielr. 75
+END:VEVENT
+BEGIN:VEVENT
+UID:weddinger-wiesel-2026-27-16@chatgpt
+DTSTAMP:20260817T153000Z
+DTSTART;TZID=Europe/Berlin:20270307T093000
+DTEND;TZID=Europe/Berlin:20270307T110000
+SUMMARY:Viktoria Mitte 1 vs. Weddinger Wiesel 1
+LOCATION:Adalbertstraße\, oben 80
+DESCRIPTION:Mini u10 Fortgeschrittene 2\nSpielr. 80
+END:VEVENT
+BEGIN:VEVENT
+UID:weddinger-wiesel-2026-27-17@chatgpt
+DTSTAMP:20260817T153000Z
+DTSTART;TZID=Europe/Berlin:20270313T110000
+DTEND;TZID=Europe/Berlin:20270313T123000
+SUMMARY:Weddinger Wiesel 1 vs. SV Empor Berlin 1
+LOCATION:Putbusser Straße 85
+DESCRIPTION:Mini u10 Fortgeschrittene 2\nSpielr. 85
+END:VEVENT
+BEGIN:VEVENT
+UID:weddinger-wiesel-2026-27-18@chatgpt
+DTSTAMP:20260817T153000Z
+DTSTART;TZID=Europe/Berlin:20270411T100000
+DTEND;TZID=Europe/Berlin:20270411T113000
+SUMMARY:FBL Berlin 1 vs. Weddinger Wiesel 1
+LOCATION:Manteuffelstraße 79 90
+DESCRIPTION:Mini u10 Fortgeschrittene 2\nSpielr. 90
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,170 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ChatGPT//Weddinger Wiesel Spielplan//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Weddinger Wiesel 1 – Mini U11 Anfänger 2
+X-WR-TIMEZONE:Europe/Berlin
+BEGIN:VEVENT
+UID:weddinger-wiesel-2-2026-27-1@chatgpt
+DTSTAMP:20260817T153000Z
+DTSTART;TZID=Europe/Berlin:20260912T093000
+DTEND;TZID=Europe/Berlin:20260912T110000
+SUMMARY:ALBA Weißensee 3 vs. Weddinger Wiesel 1
+LOCATION:Amalienstraße\, oben 2
+DESCRIPTION:Weddinger Wiesel 1 – Mini U11 Anfänger 2
+END:VEVENT
+BEGIN:VEVENT
+UID:weddinger-wiesel-2-2026-27-2@chatgpt
+DTSTAMP:20260817T153000Z
+DTSTART;TZID=Europe/Berlin:20260919T110000
+DTEND;TZID=Europe/Berlin:20260919T123000
+SUMMARY:Weddinger Wiesel 1 vs. Berlin Tiger 2
+LOCATION:Putbusser Straße 5
+DESCRIPTION:Weddinger Wiesel 1 – Mini U11 Anfänger 2
+END:VEVENT
+BEGIN:VEVENT
+UID:weddinger-wiesel-2-2026-27-3@chatgpt
+DTSTAMP:20260817T153000Z
+DTSTART;TZID=Europe/Berlin:20261004T120000
+DTEND;TZID=Europe/Berlin:20261004T133000
+SUMMARY:DBV Charlottenburg 3 vs. Weddinger Wiesel 1
+LOCATION:Schillerstraße\, oben 10
+DESCRIPTION:Weddinger Wiesel 1 – Mini U11 Anfänger 2
+END:VEVENT
+BEGIN:VEVENT
+UID:weddinger-wiesel-2-2026-27-4@chatgpt
+DTSTAMP:20260817T153000Z
+DTSTART;TZID=Europe/Berlin:20261010T110000
+DTEND;TZID=Europe/Berlin:20261010T123000
+SUMMARY:Weddinger Wiesel 1 vs. Viktoria Mitte 2
+LOCATION:Putbusser Straße 14
+DESCRIPTION:Weddinger Wiesel 1 – Mini U11 Anfänger 2
+END:VEVENT
+BEGIN:VEVENT
+UID:weddinger-wiesel-2-2026-27-5@chatgpt
+DTSTAMP:20260817T153000Z
+DTSTART;TZID=Europe/Berlin:20261107T110000
+DTEND;TZID=Europe/Berlin:20261107T123000
+SUMMARY:Weddinger Wiesel 1 vs. DBV Charlottenburg 4
+LOCATION:Putbusser Straße 18
+DESCRIPTION:Weddinger Wiesel 1 – Mini U11 Anfänger 2
+END:VEVENT
+BEGIN:VEVENT
+UID:weddinger-wiesel-2-2026-27-6@chatgpt
+DTSTAMP:20260817T153000Z
+DTSTART;TZID=Europe/Berlin:20261114T140000
+DTEND;TZID=Europe/Berlin:20261114T153000
+SUMMARY:SSV Lok Bernau 2 vs. Weddinger Wiesel 1
+LOCATION:Bernau - Zepernicker Chaussee 24
+DESCRIPTION:Weddinger Wiesel 1 – Mini U11 Anfänger 2
+END:VEVENT
+BEGIN:VEVENT
+UID:weddinger-wiesel-2-2026-27-7@chatgpt
+DTSTAMP:20260817T153000Z
+DTSTART;TZID=Europe/Berlin:20261121T110000
+DTEND;TZID=Europe/Berlin:20261121T123000
+SUMMARY:Weddinger Wiesel 1 vs. DBV Charlottenburg 2
+LOCATION:Putbusser Straße 28
+DESCRIPTION:Weddinger Wiesel 1 – Mini U11 Anfänger 2
+END:VEVENT
+BEGIN:VEVENT
+UID:weddinger-wiesel-2-2026-27-8@chatgpt
+DTSTAMP:20260817T153000Z
+DTSTART;TZID=Europe/Berlin:20261128T110000
+DTEND;TZID=Europe/Berlin:20261128T123000
+SUMMARY:Weddinger Wiesel 1 vs. ALBA Weißensee 3
+LOCATION:Putbusser Straße 30
+DESCRIPTION:Weddinger Wiesel 1 – Mini U11 Anfänger 2
+END:VEVENT
+BEGIN:VEVENT
+UID:weddinger-wiesel-2-2026-27-9@chatgpt
+DTSTAMP:20260817T153000Z
+DTSTART;TZID=Europe/Berlin:20261206T110000
+DTEND;TZID=Europe/Berlin:20261206T123000
+SUMMARY:Berlin Tiger 2 vs. Weddinger Wiesel 1
+LOCATION:Nostitzstraße (unten) 33
+DESCRIPTION:Weddinger Wiesel 1 – Mini U11 Anfänger 2
+END:VEVENT
+BEGIN:VEVENT
+UID:weddinger-wiesel-2-2026-27-10@chatgpt
+DTSTAMP:20260817T153000Z
+DTSTART;TZID=Europe/Berlin:20270109T110000
+DTEND;TZID=Europe/Berlin:20270109T123000
+SUMMARY:Weddinger Wiesel 1 vs. DBV Charlottenburg 3
+LOCATION:Putbusser Straße 38
+DESCRIPTION:Weddinger Wiesel 1 – Mini U11 Anfänger 2
+END:VEVENT
+BEGIN:VEVENT
+UID:weddinger-wiesel-2-2026-27-11@chatgpt
+DTSTAMP:20260817T153000Z
+DTSTART;TZID=Europe/Berlin:20270116T093000
+DTEND;TZID=Europe/Berlin:20270116T110000
+SUMMARY:Viktoria Mitte 2 vs. Weddinger Wiesel 1
+LOCATION:Adalbertstraße\, oben 42
+DESCRIPTION:Weddinger Wiesel 1 – Mini U11 Anfänger 2
+END:VEVENT
+BEGIN:VEVENT
+UID:weddinger-wiesel-2-2026-27-12@chatgpt
+DTSTAMP:20260817T153000Z
+DTSTART;TZID=Europe/Berlin:20270124T100000
+DTEND;TZID=Europe/Berlin:20270124T113000
+SUMMARY:DBV Charlottenburg 4 vs. Weddinger Wiesel 1
+LOCATION:Schillerstraße\, oben 46
+DESCRIPTION:Weddinger Wiesel 1 – Mini U11 Anfänger 2
+END:VEVENT
+BEGIN:VEVENT
+UID:weddinger-wiesel-2-2026-27-13@chatgpt
+DTSTAMP:20260817T153000Z
+DTSTART;TZID=Europe/Berlin:20270213T110000
+DTEND;TZID=Europe/Berlin:20270213T123000
+SUMMARY:Weddinger Wiesel 1 vs. SSV Lok Bernau 2
+LOCATION:Putbusser Straße 52
+DESCRIPTION:Weddinger Wiesel 1 – Mini U11 Anfänger 2
+END:VEVENT
+BEGIN:VEVENT
+UID:weddinger-wiesel-2-2026-27-14@chatgpt
+DTSTAMP:20260817T153000Z
+DTSTART;TZID=Europe/Berlin:20270221T100000
+DTEND;TZID=Europe/Berlin:20270221T113000
+SUMMARY:DBV Charlottenburg 2 vs. Weddinger Wiesel 1
+LOCATION:Schillerstraße\, oben 56
+DESCRIPTION:Weddinger Wiesel 1 – Mini U11 Anfänger 2
+END:VEVENT
+BEGIN:VEVENT
+UID:weddinger-wiesel-2-2026-27-15@chatgpt
+DTSTAMP:20260817T153000Z
+DTSTART;TZID=Europe/Berlin:20270227T093000
+DTEND;TZID=Europe/Berlin:20270227T110000
+SUMMARY:ALBA Weißensee 3 vs. Weddinger Wiesel 1
+LOCATION:Amalienstraße\, oben 58
+DESCRIPTION:Weddinger Wiesel 1 – Mini U11 Anfänger 2
+END:VEVENT
+BEGIN:VEVENT
+UID:weddinger-wiesel-2-2026-27-16@chatgpt
+DTSTAMP:20260817T153000Z
+DTSTART;TZID=Europe/Berlin:20270306T110000
+DTEND;TZID=Europe/Berlin:20270306T123000
+SUMMARY:Weddinger Wiesel 1 vs. Berlin Tiger 2
+LOCATION:Putbusser Straße 61
+DESCRIPTION:Weddinger Wiesel 1 – Mini U11 Anfänger 2
+END:VEVENT
+BEGIN:VEVENT
+UID:weddinger-wiesel-2-2026-27-17@chatgpt
+DTSTAMP:20260817T153000Z
+DTSTART;TZID=Europe/Berlin:20270314T100000
+DTEND;TZID=Europe/Berlin:20270314T113000
+SUMMARY:DBV Charlottenburg 3 vs. Weddinger Wiesel 1
+LOCATION:Waldschulallee 66
+DESCRIPTION:Weddinger Wiesel 1 – Mini U11 Anfänger 2
+END:VEVENT
+BEGIN:VEVENT
+UID:weddinger-wiesel-2-2026-27-18@chatgpt
+DTSTAMP:20260817T153000Z
+DTSTART;TZID=Europe/Berlin:20270410T110000
+DTEND;TZID=Europe/Berlin:20270410T123000
+SUMMARY:Weddinger Wiesel 1 vs. Viktoria Mitte 2
+LOCATION:Putbusser Straße 70
+DESCRIPTION:Weddinger Wiesel 1 – Mini U11 Anfänger 2
+END:VEVENT
+END:VCALENDAR
